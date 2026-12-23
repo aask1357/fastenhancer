@@ -259,6 +259,7 @@ Please refer to [document](https://aask1357.github.io/fastenhancer/onnx) for str
 ## DNS-Challenge 16kHz
 * Trained using DNS-Challenge-3 wideband training dataset.
   * Without `emotional_speech` and `singing_voice`.
+  * With multilingual speech data, including French, German, Italian, Mandarin, English (read_speech), Russian, Spanish.
   * With VCTK-0.92 clean speech except `p232` and `p257` speakers.
   * RIRs were not convolved to the clean speech.
   * Unlike in Voicebank-Demand, we didn't use PESQLoss.
@@ -658,3 +659,11 @@ Please refer to [document](https://aask1357.github.io/fastenhancer/onnx) for str
 <p>
   <sup>a</sup> RTF measured on a single thread of a laptop CPU (Apple M5, MacBook Air) 
 </p>
+
+# License
+
+The code is released under the [MIT License](LICENSE).
+
+Ideally, we'd love to release the pretrained weights under the MIT License too, so they'd be free for commercial use. However, some of the training datasets are under non-commercial licenses, and there are no clear global guidelines on how to license checkpoints for noise reduction models (as opposed to generative models) when the training data comes with a mix of licenses.
+
+So anyone who wants to use the pretrained weights commercially will need to do so at their own risk.
